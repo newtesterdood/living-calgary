@@ -1,0 +1,50 @@
+[
+  {
+    "id": "transit-calgary",
+    "name": "Calgary Transit CTrain and buses",
+    "provider": "Calgary Transit / City of Calgary",
+    "category": "transit",
+    "docs": "https://data.calgary.ca/Transportation-Transit/Calgary-Transit-Realtime-Vehicle-Positions-GTFS-RT/am7c-qe3u",
+    "endpoint": "https://data.calgary.ca/download/am7c-qe3u/application%2Foctet-stream",
+    "dataType": "GTFS-realtime vehicle positions",
+    "coverage": "City of Calgary",
+    "auth": "none",
+    "pricing": "free",
+    "rateLimit": "not published; polled every 15 s",
+    "updateFrequency": "30 s",
+    "observedLatency": null,
+    "license": "Open Government Licence – City of Calgary (https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa)",
+    "class": "live",
+    "status": "integrated",
+    "tested": {
+      "at": "2026-12-24",
+      "result": "HTTP 200, 13.7 kB protobuf; 263 live vehicles decoded with fresh header timestamp (static GTFS zip verified via HTTP 206 range GET)"
+    },
+    "limitations": "Socrata redirects downloads to signed S3 URLs; HEAD requests to the redirected S3 object return 403, so GET is required. Per-vehicle timestamps in vehiclepositions.pb are bogus (e.g. 608287488 s), so the city adapter falls back to the live feed header timestamp. Vehicles omit route_id (trip_id only), so they are currently drawn as buses labelled by vehicle ID until trip→route mapping is added.",
+    "adapter": "cities/calgary/adapters/transit/calgary.ts"
+  },
+  {
+    "id": "calgary-cameras",
+    "name": "City of Calgary traffic cameras",
+    "provider": "City of Calgary",
+    "category": "roads",
+    "docs": "https://data.calgary.ca/Transportation-Transit/Traffic-Cameras/k7p9-kppz",
+    "endpoint": "https://data.calgary.ca/resource/k7p9-kppz.json",
+    "dataType": "JSON camera locations and HTTPS still image URLs",
+    "coverage": "City of Calgary",
+    "auth": "none",
+    "pricing": "free",
+    "rateLimit": "not published; polled every 10 min",
+    "updateFrequency": "minutes",
+    "observedLatency": null,
+    "license": "Open Government Licence – City of Calgary (https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa)",
+    "class": "live",
+    "status": "integrated",
+    "tested": {
+      "at": "2026-12-24",
+      "result": "HTTP 200, 216 cameras; sample image https://trafficcam.calgary.ca/loc0.jpg returned HTTP 200 JPEG (125 kB)"
+    },
+    "limitations": "Directory rows do not carry per-camera capture timestamps; HTTP image URLs are normalized to HTTPS.",
+    "adapter": "cities/calgary/adapters/roads/cameras.ts"
+  }
+]

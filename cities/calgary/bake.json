@@ -1,0 +1,24 @@
+{
+  "osm": "https://download.geofabrik.de/north-america/canada/alberta/alberta-latest.osm.pbf",
+  "gtfs": [
+    "https://data.calgary.ca/download/npk7-z3bj/application%2Fzip"
+  ],
+  "landmarks": [
+    ["\\bcalgary tower\\b", "concrete", 3],
+    ["\\bthe bow\\b", "glass", 0],
+    ["\\bbrookfield place\\b", "glass", 0],
+    ["\\btelus sky\\b", "glass", 0],
+    ["\\bpeace bridge\\b", "structure", 9],
+    ["\\breconciliation bridge\\b|\\blangevin bridge\\b", "structure", 9],
+    ["\\blouise bridge\\b", "structure", 0],
+    ["\\bgmc stadium\\b|\\bgrandstand\\b", "concrete", 9],
+    ["\\bsuncor energy centre\\b|\\bbow valley square\\b", "glass", 0],
+    ["\\bscotiabank saddledome\\b|\\bsaddledome\\b", "concrete", 9],
+    ["\\bbmo centre\\b", "glass", 0],
+    ["\\bstudio bell\\b|\\bnational music centre\\b", "stone", 0],
+    ["\\bcalgary city hall\\b|\\bmunicipal building\\b", "civic", 0],
+    ["\\bcentral library\\b", "glass", 0],
+    ["\\beighth avenue place\\b", "glass", 0],
+    ["\\bstephen avenue\\b", "brick", 0]
+  ]
+}

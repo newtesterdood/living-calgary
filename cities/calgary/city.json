@@ -1,0 +1,96 @@
+{
+  "v": 1,
+  "id": "calgary",
+  "name": "Calgary",
+  "title": "Living Calgary",
+  "region": "Calgary",
+  "description": "A miniature Calgary that runs on the real city's data.",
+  "tz": "America/Edmonton",
+  "units": "metric",
+  "seasons": "north",
+  "center": { "lat": 51.0447, "lon": -114.0719 },
+  "bounds": { "south": 50.8648, "west": -114.3577, "north": 51.2246, "east": -113.7861 },
+  "air": { "lat": 51.1188, "lon": -114.0099, "nm": 40 },
+  "airport": {
+    "icao": "CYYC",
+    "iata": "YYC",
+    "name": "Calgary International",
+    "lat": 51.118822,
+    "lon": -114.009933,
+    "groundM": 1084,
+    "geoidM": -17,
+    "runways": [
+      ["17L", 51.149, -113.99029, "35R", 51.11036, -113.99019],
+      ["17R", 51.130889, -114.021542, "35L", 51.096167, -114.021542],
+      ["11", 51.126614, -114.036481, "29", 51.115667, -114.006333]
+    ]
+  },
+  "transit": [
+    {
+      "id": "calgary",
+      "name": "Calgary Transit",
+      "vehicles": "https://data.calgary.ca/download/am7c-qe3u/application%2Foctet-stream",
+      "gtfs": "https://data.calgary.ca/download/npk7-z3bj/application%2Fzip"
+    }
+  ],
+  "view": {
+    "open": { "x": 400, "z": -100, "dist": 5200, "az": 20, "tilt": 30 },
+    "openPhone": { "x": 400, "z": -100, "dist": 6800, "az": 20, "tilt": 32 }
+  },
+  "places": [
+    [
+      "Downtown & Bow River",
+      { "x": 0, "z": -590, "dist": 4200, "az": 20, "tilt": 34 }
+    ],
+    [
+      "Calgary Tower / Stephen Ave",
+      { "x": 520, "z": -30, "dist": 2200, "az": 35, "tilt": 38 }
+    ],
+    [
+      "The Bow & Telus Sky",
+      { "x": 700, "z": -340, "dist": 1600, "az": 230, "tilt": 26 }
+    ],
+    [
+      "Peace Bridge & Bow River",
+      { "x": -960, "z": -890, "dist": 1100, "az": 152, "tilt": 24 }
+    ],
+    [
+      "Reconciliation Bridge (Cam 31)",
+      { "x": 1350, "z": -680, "dist": 1200, "az": 262, "tilt": 22 }
+    ],
+    [
+      "Central Library & Studio Bell",
+      { "x": 1160, "z": -160, "dist": 1200, "az": 300, "tilt": 28 }
+    ],
+    [
+      "Stampede Park",
+      { "x": 1410, "z": 770, "dist": 2800, "az": -15, "tilt": 36 }
+    ],
+    [
+      "YYC Airport",
+      { "x": 4340, "z": -8250, "dist": 6500, "az": 25, "tilt": 40 }
+    ],
+    [
+      "Whole city",
+      { "x": 0, "z": 0, "dist": 44000, "az": 0, "tilt": 50 }
+    ]
+  ],
+  "labels": {
+    "water": [
+      ["Bow River", -850, -980, 18],
+      ["Elbow River", 520, 1470, 14],
+      ["Glenmore Reservoir", -3020, 5870, 24]
+    ]
+  },
+  "text": {
+    "searchHint": "Try CTrain, 301, Stampede, Bow River, or a flight number.",
+    "credits": [
+      "Contains information licensed under the ",
+      ["Open Government Licence – City of Calgary", "https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa"],
+      " (Calgary Transit GTFS / GTFS-Realtime and traffic cameras). Map data © ",
+      ["OpenStreetMap contributors", "https://www.openstreetmap.org/copyright"],
+      "."
+    ],
+    "standing": "An independent experiment. Not affiliated with or endorsed by the City of Calgary, Calgary Transit, or any other data provider. Not for navigation, safety or travel decisions."
+  }
+}
